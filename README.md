@@ -2,6 +2,10 @@
 
 Two tiny native macOS menu-bar apps. No dependencies, no account, no telemetry, everything stays on your Mac.
 
+<p align="center">
+  <img src="docs/hero.png" alt="Capt's screenshot history and Clip's clipboard history, side by side" width="860">
+</p>
+
 | | **Capt** — screenshots | **Clip** — clipboard history |
 |---|---|---|
 | Shortcut | **⇧⌘6** area · **⇧⌘8** full screen · **⇧⌘7** capture → Claude Code | **⌃⌘V** |
@@ -10,6 +14,29 @@ Two tiny native macOS menu-bar apps. No dependencies, no account, no telemetry, 
 
 Requirements: macOS 13 Ventura or later, Apple Silicon or Intel.
 Language: English, or French if your Mac's first language is French (force it with `defaults write local.capt language -string en`, same for `local.clip`).
+
+## Capt: screenshots that land where you need them
+
+<p align="center">
+  <img src="docs/capt.png" alt="Capt: menu-bar history, floating thumbnail with a send-to-Claude-Code button, and the Sent to Ghostty confirmation" width="760">
+</p>
+
+- **⇧⌘6** select an area (same as ⌘⇧4: Space for a window, Esc to cancel). **⇧⌘8** full screen.
+- The PNG is saved as `2026-12-20_14-32-05_safari.png` in `~/Desktop/Captures` and copied to the clipboard.
+- A thumbnail slides in: drag it anywhere, click it to open, or hit the terminal button to send it to Claude Code.
+- **⇧⌘7** captures and pastes the file path straight into your terminal (Claude Code, Codex, Ghostty, Terminal, iTerm, VS Code, Cursor), or the image into the Claude app.
+- Click the menu-bar icon for your last 12 screenshots.
+
+## Clip: your clipboard history, Windows+V for Mac
+
+<p align="center">
+  <img src="docs/clip.png" alt="Clip: searching the clipboard history for github, and previewing a copied screenshot" width="760">
+</p>
+
+- **⌃⌘V** opens your last 300 copies right under the text cursor: text, links, images, files, colors, code.
+- Type to search (accent- and typo-tolerant, includes text inside images). **↩** or **⌘1–⌘9** pastes, **⌥↩** pastes as plain text.
+- Pin what you reuse (**⌘P**), save snippets (**⌘S**), preview with **Space**, copy the text out of any screenshot (on-device OCR).
+- Password managers and confidential items are never recorded.
 
 ## Install in one prompt (Claude Code / Codex)
 
